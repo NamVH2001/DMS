@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# pytest cache
+.pytest_cache/
+
+# VSCode settings (nếu không muốn commit)
+.vscode/
+
+# Virtual environments
+.env/
+.venv/
+ENV/
+env/
+venv/
+
+# Logs
+*.log
+
+# Selenium specific (nếu có output, screenshots)
+screenshots/
+reports/

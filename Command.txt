@@ -1,0 +1,21 @@
+-----------------VSCode + Python + Anaconda + Pytest-----------------
+#Tạo môi trường
+conda create --name NAME_ENV python=3.11 
+#Kích hoạt môi trường
+conda activate NAME_ENV
+#Thoát
+conda deactivate
+#List
+conda env list
+#Xóa
+conda env remove --name TEST-SCRIPT-Myanma
+#Tìm thư viện trong Visual Code
+Ctrl + Shift + P
+#Tạo mục thư viện đang có
+pip freeze > requirements.txt
+# Chạy testcase
+pytest -s
+
+
+
+
